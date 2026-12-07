@@ -7,7 +7,7 @@ However, data mining is not a single operation. It involves several steps, start
 
 These steps help convert raw data into meaningful information that can be used for decision-making.
 
-In this article, we will learn about the[steps in data mining](https://www.tpointtech.com/data-mining-steps), their importance, examples, and the complete data mining process.
+In this article, we will learn about the [steps in data mining](https://www.tpointtech.com/data-mining-steps), their importance, examples, and the complete data mining process.
 
 What Is Data Mining?
 
